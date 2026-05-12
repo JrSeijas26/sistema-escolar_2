@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Formacion extends Model
+{
+    protected $table = 'formacions';
+
+    protected $fillable = [
+        'personal_id',
+        'titulo',
+        'institucion',
+        'nivel',
+        'fecha_graduacion',
+        'archivo'
+    ];
+
+    public function persanal()
+    {
+        return $this->belongsTo(Personal::class);
+    }
+}
